@@ -172,7 +172,7 @@ h3 { margin: 0 0 0.625rem; font-family: var(--sans); font-size: 1.125rem; font-w
 .giving-card .info-list dt{color:#C7CCD6}
 .giving-card .empty{color:#9AA3B2;border-color:#33393F;background:transparent}
 .info-list{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:0;margin:0;padding:0;min-width:0}
-.info-list dt{min-width:0;padding:8px 10px 8px 0;border-top:1px solid #D9DEE6;font:600 12px/1.6 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans TC",sans-serif;letter-spacing:.08em;color:#4B5563;overflow-wrap:anywhere}
+.info-list dt{min-width:0;margin:0;padding:8px 10px 8px 0;border-top:1px solid #D9DEE6;font:600 12px/1.6 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans TC",sans-serif;letter-spacing:.08em;color:#4B5563;overflow-wrap:anywhere}
 .info-list dd{min-width:0;margin:0;padding:8px 0;border-top:1px solid #D9DEE6;font:400 14px/1.75 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans TC",sans-serif;color:#0E1116;overflow-wrap:anywhere}
 @media (max-width:900px){
 .cards.pastors{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -219,3 +219,13 @@ h3 { margin: 0 0 0.625rem; font-family: var(--sans); font-size: 1.125rem; font-w
 #top.hero,#live{padding-inline:0}
 #story .vision-kicker{color:#4B5563}
 @media(max-width:600px){#news-list{grid-template-columns:minmax(0,1fr)}}
+
+/* Contact details: aligned desktop rows and readable stacked phone fields. */
+.info-list .button{max-width:100%;white-space:normal}
+@media(max-width:600px){
+  .info-list{grid-template-columns:minmax(0,1fr)}
+  .info-list dt{padding:14px 0 3px;border-top:1px solid #D9DEE6}
+  .info-list dd{padding:0 0 14px;border-top:0}
+  .info-list dd .button{margin-top:8px}
+  .visit-grid>div:first-child{padding:24px 20px}
+}
