@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>火樂教會 SHiNE Church｜喜樂的光明之子</title>
+  <meta name="description" content="火樂教會 SHiNE Church，喜樂的光明之子。台中南屯主日崇拜、兒童主日學、教會生活與聚會交通資訊。">
+  <link rel="icon" href="/shine-church/logo.png">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳至主內容</a>
+  <div id="preview-banner" class="preview-banner" role="status" hidden>草稿預覽，尚未發布</div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="回到頁首">
+        <img class="brand-logo" src="/shine-church/logo.png" alt="火樂教會 SHiNE Church" width="136" height="63">
+        <span id="brand-name" class="brand-name">教會</span>
+      </a>
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">選單</button>
+      <nav id="site-nav" class="site-nav" aria-label="主要導覽">
+        <a href="#welcome">第一次來</a>
+        <a href="#news">消息</a>
+        <a href="#story">故事異象</a>
+        <a href="#meetings">聚會</a>
+        <a href="#pastors">牧者講道</a>
+        <a href="#social">社群</a>
+        <a href="#visit">奉獻交通</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div id="status" class="status wrap" role="status" aria-live="polite"></div>
+
+    <section id="top" class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p id="hero-eyebrow" class="eyebrow" hidden></p>
+          <h1 id="hero-title" class="hero-title">歡迎來到我們的教會</h1>
+          <p id="hero-subtitle" class="hero-subtitle" hidden></p>
+          <div class="hero-actions">
+            <a class="btn btn-dark" href="#meetings">聚會時間</a>
+            <a class="btn btn-yellow" href="#visit">交通與聯絡</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img id="hero-image" src="/shine-church/original-spark.jpg" alt="教會首頁照片" width="800" height="900">
+        </figure>
+      </div>
+    </section>
+
+    <section id="quick" class="quick" aria-labelledby="quick-title" hidden>
+      <div class="wrap quick-inner">
+        <h2 id="quick-title" class="quick-title">主日速查</h2>
+        <ul id="quick-list" class="quick-list"></ul>
+      </div>
+    </section>
+
+    <section id="welcome" class="section welcome" aria-labelledby="welcome-title">
+      <div class="wrap welcome-grid">
+        <div>
+          <p class="section-no">00</p>
+          <h2 id="welcome-title" class="section-title">歡迎第一次來</h2>
+        </div>
+        <div class="welcome-body">
+          <p id="welcome-tagline" class="lead" hidden></p>
+          <p id="welcome-entrance" class="welcome-line" hidden></p>
+          <p id="welcome-meeting" class="welcome-line" hidden></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="news" class="section sand" aria-labelledby="news-title">
+      <div class="wrap">
+        <p class="section-no">01</p>
+        <h2 id="news-title" class="section-title">最新消息</h2>
+        <div id="news-list" class="cards three"></div>
+        <p id="news-empty" class="empty" hidden>目前沒有公告。</p>
+      </div>
+    </section>
+
+    <section id="story" class="section" aria-labelledby="story-title">
+      <div class="wrap">
+        <p class="section-no">02</p>
+        <h2 id="story-title" class="section-title">故事與異象</h2>
+        <p id="story-text" class="story-text" hidden></p>
+        <ol id="vision-list" class="vision-list"></ol>
+      </div>
+    </section>
+
+    <section id="meetings" class="section sand" aria-labelledby="meetings-title">
+      <div class="wrap">
+        <p class="section-no">03</p>
+        <h2 id="meetings-title" class="section-title">聚會清單</h2>
+        <ol id="meeting-list" class="meeting-list"></ol>
+        <p id="meeting-empty" class="empty" hidden>聚會資訊尚未提供。</p>
+      </div>
+    </section>
+
+    <section id="pastors" class="section" aria-labelledby="pastors-title">
+      <div class="wrap">
+        <p class="section-no">04</p>
+        <h2 id="pastors-title" class="section-title">牧者與講道</h2>
+        <div id="pastor-list" class="cards pastors"></div>
+      <article id="sermon" class="sermon" hidden>
+          <img id="sermon-image" class="sermon-image" alt="" hidden>
+          <div class="sermon-body">
+            <p class="eyebrow">講道影音</p>
+            <h3 id="sermon-title" class="sermon-title"></h3>
+            <p id="sermon-text"></p>
+            <p id="sermon-link-wrap" hidden></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="social" class="section sand" aria-labelledby="social-title" hidden>
+      <div class="wrap">
+        <p class="section-no">05</p>
+        <h2 id="social-title" class="section-title">社群與週報</h2>
+        <ul id="social-list" class="social-list"></ul>
+      </div>
+    </section>
+
+    <section id="visit" class="section" aria-labelledby="visit-title">
+      <div class="wrap visit-grid">
+        <div>
+          <p class="section-no">06</p>
+          <h2 id="visit-title" class="section-title">交通與奉獻</h2>
+          <dl id="contact-list" class="info-list"></dl>
+        </div>
+        <div class="giving-card">
+          <h3>奉獻資訊</h3>
+          <dl id="giving-list" class="info-list"></dl>
+          <p id="giving-empty" class="empty" hidden>奉獻資訊尚未提供。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p id="footer-name" class="footer-name"></p>
+      <p id="footer-english" class="footer-english"></p>
+    </div>
+  </footer>
+</body>
+</html>

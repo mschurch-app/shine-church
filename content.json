@@ -1,0 +1,146 @@
+{
+  "content": {
+    "hero": {
+      "eyebrow": "SHiNE CHURCH · TAICHUNG",
+      "title": "火樂教會，\n喜樂的光明之子。",
+      "subtitle": "在這座城市，一起認識信仰、分享生活，\n走進有盼望的每一天。",
+      "image": "/shine-church/original-spark.jpg"
+    },
+    "church": {
+      "name": "火樂教會",
+      "english": "SHiNE Church",
+      "tagline": "喜樂的光明之子",
+      "address": "台中市南屯區大墩十七街121-1號（地下室）",
+      "entrance": "入口位於全家便利商店旁",
+      "phone": "04-2310-7939",
+      "story": "火樂教會前身為台中烈火教會，從家庭小組開始，在恩典中成長。2024年5月與 iM 行動教會合併，更名為火樂教會。我們持續傳揚福音、祝福社區，活出榮耀基督的生命。"
+    },
+    "visions": [
+      {
+        "title": "探索世界",
+        "text": "走向不同的地方、領域與族群。"
+      },
+      {
+        "title": "擴張神國",
+        "text": "在生活裡作光作鹽，帶出屬天的影響力。"
+      },
+      {
+        "title": "沒有極限",
+        "text": "回應耶穌的呼召，讓福音繼續前行。"
+      }
+    ],
+    "meetings": [
+      {
+        "name": "主日崇拜",
+        "day": "每週日",
+        "time": "10:30–12:00",
+        "detail": "一起敬拜、聆聽信息，歡迎第一次來的你。"
+      },
+      {
+        "name": "兒童主日學",
+        "day": "每週日",
+        "time": "10:30–12:00",
+        "detail": "學齡前、國小低年級與高年級分齡聚會。"
+      },
+      {
+        "name": "學青團契",
+        "day": "每週日",
+        "time": "12:30–14:00",
+        "detail": "國高中生、大學生；主日聚會為10:30–12:00。"
+      },
+      {
+        "name": "禱告會／查經課",
+        "day": "週四",
+        "time": "19:45–21:00",
+        "detail": "第一、三週禱告會；第二、四週查經課。"
+      },
+      {
+        "name": "社區歌仔戲教室",
+        "day": "週五",
+        "time": "09:30–12:00",
+        "detail": "用才藝連結社區，歡迎來電了解。"
+      },
+      {
+        "name": "小組聚會",
+        "day": "週間／主日",
+        "time": "洽詢教會",
+        "detail": "一起分享生活、彼此關懷，請來電尋找合適的小組。"
+      }
+    ],
+    "pastors": [
+      {
+        "name": "松慕強 & 蔡佩芳夫婦",
+        "role": "主任牧師、師母",
+        "image": "/shine-church/pastor-song.jpg"
+      },
+      {
+        "name": "吳俊璋",
+        "role": "牧師",
+        "image": "/shine-church/pastor-wu.jpg"
+      },
+      {
+        "name": "陳玟潔",
+        "role": "牧師",
+        "image": "/shine-church/pastor-chen.jpg"
+      },
+      {
+        "name": "張淑華",
+        "role": "傳道",
+        "image": "/shine-church/minister-chang.jpg"
+      }
+    ],
+    "news": [
+      {
+        "title": "歡慶聖誕・盡在火樂歌仔戲",
+        "category": "教會生活",
+        "date": "",
+        "text": "官網公告：12月26日13:20，安和國中磐石館音樂廳，公益演出免費進場。活動年份及場次請以原公告或教會確認為準。",
+        "image": "/shine-church/christmas.jpg",
+        "url": "https://www.shine-church.org/post/歡慶聖誕。盡在火樂歌仔戲",
+        "expires": "",
+        "visible": true
+      },
+      {
+        "title": "2027 熱火籃球營",
+        "category": "青少年",
+        "date": "",
+        "text": "籃球訓練與品格課程，陪伴青少年在球場上成長。時間、費用與名額請查閱營會報名頁。",
+        "image": "/shine-church/basketball.png",
+        "url": "https://mchurch.online/heat-camp-2027.html",
+        "expires": "",
+        "visible": true
+      },
+      {
+        "title": "讓活水流進需要的地方",
+        "category": "關懷行動",
+        "date": "",
+        "text": "火樂官網分享「奉獻一口活水井計畫」，邀請大家一起關心缺水地區。計畫進度與參與方式請查閱原公告。",
+        "image": "/shine-church/water-well.jpg",
+        "url": "https://www.shine-church.org/post/奉獻一口活水井計畫",
+        "expires": "",
+        "visible": true
+      }
+    ],
+    "social": {
+      "instagram": "https://www.instagram.com/shinechurch0401/",
+      "youtube": "https://www.youtube.com/channel/UC-aXkHgB_wHR2Y0TJF6o23A",
+      "facebook": "https://www.facebook.com/BlazingChurch",
+      "bulletin": "https://shine-church.blogspot.com/",
+      "giving": "https://www.shine-church.org/dedication"
+    },
+    "sermon": {
+      "title": "把信仰帶進每一天",
+      "text": "在火樂教會 YouTube 頻道，聆聽主日信息與敬拜，一起走在信仰的路上。",
+      "url": "https://www.youtube.com/channel/UC-aXkHgB_wHR2Y0TJF6o23A",
+      "image": "/shine-church/original-spark.jpg"
+    },
+    "giving": {
+      "organization": "社團法人臺中市火種關懷協會",
+      "taxId": "87165345",
+      "bank": "永豐銀行 南台中分行",
+      "code": "807",
+      "account": "038-018-00183101"
+    }
+  },
+  "revision": 1
+}
