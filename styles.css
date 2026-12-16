@@ -225,3 +225,37 @@ ul, ol, dl { margin: 0; padding: 0; }
 .youtube-frame iframe { display: block; border: 0; width: 100%; height: 100%; min-height: 200px; }
 @media (max-width: 900px) { .live-panel { grid-template-columns: minmax(0,1fr) minmax(0,1fr); } .live-actions { grid-column: 1 / -1; } }
 @media (max-width: 600px) { .live-panel { grid-template-columns: minmax(0,1fr); gap: 1rem; } .live-actions { grid-column: auto; } .sermon { padding: 1rem; } }
+
+/* The three official statements remain editable content. */
+#story { background: #102441; color: var(--cream); }
+#story .section-no, .vision-kicker { color: #F2B84B; }
+#story .section-title { font-size: 1.3rem; margin-bottom: 1rem; font-weight: 600; }
+.vision-kicker { letter-spacing: .1em; font-size: .8rem; font-weight: 700; }
+.vision-declaration { display: flex; flex-wrap: wrap; gap: .1em .5em; font-size: clamp(2rem,4.3vw,3.7rem); font-weight: 800; line-height: 1.25; letter-spacing: -.04em; margin-bottom: 1.75rem; }
+.vision-declaration span { display: block; }
+#story .story-text { font-size: 1rem; color: #E0E6DF; max-width: 48rem; margin-bottom: 2.5rem; }
+#vision-list { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1.5rem; }
+#vision-list .vision { display: flex; flex-direction: column; gap: 0; min-width: 0; padding: 0; border: 1px solid #52647C; border-radius: 6px; overflow: hidden; background: #fff; color: var(--ink); }
+.vision-image { display: block; width: 100%; max-width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
+.vision-body { padding: 1.5rem; min-width: 0; }
+.vision-body .vision-no { display: block; font-size: 1rem; margin-bottom: .5rem; }
+.vision-body p { margin-bottom: 0; }
+.vision-title { font-size: 1.65rem; margin-bottom: .75rem; }
+@media (max-width: 760px) { #vision-list { grid-template-columns: minmax(0,1fr); } .vision-image { max-height: 360px; object-fit: contain; background: var(--sand); } }
+
+.vision-visual-note { color: #CAD8E7; font-size: .8rem; margin-top: 1rem; margin-bottom: 0; }
+
+/* Original church symbols lead; photography supports each statement. */
+#story { background: #fff; color: var(--ink); }
+#story .story-text { color: var(--muted); }
+#story .section-no, .vision-kicker { color: var(--orange); }
+#vision-list .vision { background: #fff; border-color: var(--line); }
+.vision-body { padding: 2rem 1.5rem 1.5rem; text-align: center; }
+.vision-symbol { width: 112px; height: 112px; object-fit: contain; margin: 0 auto 1.75rem; }
+.vision-image { width: 100%; height: auto; aspect-ratio: 16 / 10; max-height: 280px; object-fit: cover; margin-top: auto; }
+.vision-visual-note { color: var(--muted); }
+
+#story { padding-block: 4rem; }
+#story .story-text { margin-bottom: 2rem; }
+.vision-body { padding: 1.5rem 1.25rem 1.25rem; }
+.vision-symbol { width: 96px; height: 96px; margin-bottom: 1.25rem; }

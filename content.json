@@ -18,15 +18,18 @@
     "visions": [
       {
         "title": "探索世界",
-        "text": "走向不同的地方、領域與族群。"
+        "text": "前往一般人及教會所不願去、不敢去也不想去的地方、領域及族群。",
+        "image": "/shine-church/vision-photo-explore.jpg"
       },
       {
         "title": "擴張神國",
-        "text": "在生活裡作光作鹽，帶出屬天的影響力。"
+        "text": "神呼召我們在那裡作光作鹽、擴張祂的國度、發揮屬天的影響力。",
+        "image": "/shine-church/vision-photo-kingdom.jpg"
       },
       {
         "title": "沒有極限",
-        "text": "回應耶穌的呼召，讓福音繼續前行。"
+        "text": "好像耶穌升天前所命令的，我們要傳福音，沒有盡頭、沒有極限！",
+        "image": "/shine-church/vision-photo-limitless.jpg"
       }
     ],
     "meetings": [

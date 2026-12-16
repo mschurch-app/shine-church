@@ -156,15 +156,22 @@
 
   function renderStory(c) {
     setText('story-text', obj(c.church).story);
+    var declaration = $('vision-declaration');
+    clear(declaration);
+    arr(c.visions).map(obj).filter(function (v) { return str(v.title); }).forEach(function (v) { declaration.appendChild(el('span', '', str(v.title) + '。')); });
     var list = $('vision-list');
     clear(list);
     arr(c.visions).map(obj).filter(function (v) { return str(v.title) || str(v.text); }).forEach(function (v, i) {
       var li = el('li', 'vision');
-      li.appendChild(el('span', 'vision-no', num(i)));
+      var image = safeUrl(v.image);
+      if (image) { var visual = el('img', 'vision-image'); visual.src = image; visual.alt = str(v.title) + '異象概念視覺'; visual.loading = 'lazy'; visual.width = 1024; visual.height = 1024; }
       var b = el('div', 'vision-body');
+      var symbols = {'探索世界': 'vision-explore.svg', '擴張神國': 'vision-kingdom.svg', '沒有極限': 'vision-limitless.svg'};
+      if (symbols[str(v.title)]) { var symbol = el('img', 'vision-symbol'); symbol.src = '/shine-church/' + symbols[str(v.title)]; symbol.alt = ''; symbol.width = 112; symbol.height = 112; b.appendChild(symbol); }
       if (str(v.title)) b.appendChild(el('h3', 'vision-title', str(v.title)));
       if (str(v.text)) b.appendChild(el('p', '', str(v.text)));
       li.appendChild(b);
+      if (image) li.appendChild(visual);
       list.appendChild(li);
     });
   }
@@ -309,7 +316,7 @@
 
   function load() {
     setStatus('內容載入中…');
-    var url = './content.json';
+    var url = './content.json?v=vision-photo-1';
     fetch(url, { headers: { Accept: 'application/json' } }).then(function (r) {
       return r.json().catch(function () { return {}; }).then(function (d) {
         if (!r.ok) {
