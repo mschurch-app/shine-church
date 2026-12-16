@@ -203,6 +203,10 @@ ul, ol, dl { margin: 0; padding: 0; }
 .brand-logo { width:136px; height:auto; object-fit:contain; }
 .brand-name { display:none; }
 
-/* Compact news previews keep announcements easy to scan. */
-.news-card .card-img { height: 160px; aspect-ratio: auto; object-fit: contain; background: var(--sand); padding: .5rem; }
-@media (max-width: 600px) { .news-card .card-img { height: 140px; } }
+/* Prevent poster intrinsic dimensions from widening grid tracks. */
+#news-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+#news-list > .news-card { min-width: 0; width: 100%; margin-top: 0; }
+.news-card .card-body { min-width: 0; }
+.news-card .card-img { display: block; width: 100%; max-width: 100%; height: auto; aspect-ratio: 16 / 9; max-height: 240px; object-fit: contain; background: var(--sand); }
+@media (max-width: 900px) { #news-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { #news-list { grid-template-columns: minmax(0, 1fr); } }
