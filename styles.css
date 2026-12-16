@@ -202,3 +202,7 @@ ul, ol, dl { margin: 0; padding: 0; }
 /* Original church lockup: preserve its full aspect ratio. */
 .brand-logo { width:136px; height:auto; object-fit:contain; }
 .brand-name { display:none; }
+
+/* Compact news previews keep announcements easy to scan. */
+.news-card .card-img { height: 160px; aspect-ratio: auto; object-fit: contain; background: var(--sand); padding: .5rem; }
+@media (max-width: 600px) { .news-card .card-img { height: 140px; } }
