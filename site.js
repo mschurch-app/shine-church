@@ -23,7 +23,7 @@
   function safeUrl(v) {
     v = str(v);
     if (!v) return '';
-    if (/^\/(assets|uploads)\/[^\s]*$/.test(v) && v.indexOf('..') < 0) return v;
+    if (/^\/shine-church\/[a-zA-Z0-9._-]+$/.test(v) && v.indexOf('..') < 0) return v;
     try {
       var u = new URL(v);
       if (u.protocol === 'http:' || u.protocol === 'https:') return u.href;
