@@ -212,9 +212,6 @@
     show($('sermon'), !!has);
     setText('sermon-title', s.title);
     setText('sermon-text', s.text);
-    var simg = $('sermon-image');
-    var surl = safeUrl(s.image);
-    if (surl) { simg.src = surl; show(simg, true); } else { simg.removeAttribute('src'); show(simg, false); }
     var wrap = $('sermon-link-wrap');
     clear(wrap);
     var link1 = safeUrl(s.url);

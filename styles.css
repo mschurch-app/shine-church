@@ -210,3 +210,18 @@ ul, ol, dl { margin: 0; padding: 0; }
 .news-card .card-img { display: block; width: 100%; max-width: 100%; height: auto; aspect-ratio: 16 / 9; max-height: 240px; object-fit: contain; background: var(--sand); }
 @media (max-width: 900px) { #news-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 600px) { #news-list { grid-template-columns: minmax(0, 1fr); } }
+
+/* Weekly service and the official sermon playlist. */
+.live-section { padding: 1.5rem 0; background: var(--sand); }
+.live-panel { display: grid; grid-template-columns: minmax(0,1.1fr) minmax(0,1fr) minmax(0,1fr); gap: 1.5rem; align-items: center; }
+.live-panel > * { min-width: 0; }
+.live-panel h2 { font-size: clamp(1.5rem,3vw,2rem); margin-bottom: .5rem; }
+.live-panel p { margin-bottom: .5rem; }
+.live-clock { border-left: 3px solid var(--yellow); padding-left: 1rem; }
+.countdown-digits { font-size: clamp(1.5rem,3vw,2.1rem); font-weight: 750; font-variant-numeric: tabular-nums; line-height: 1.4; white-space: nowrap; }
+.live-actions { display: grid; gap: .5rem; justify-items: start; }
+.live-note { font-size: .8rem; color: var(--muted); }
+.youtube-frame { min-width: 0; width: 100%; aspect-ratio: 16 / 9; min-height: 200px; background: #111; border-radius: 4px; overflow: hidden; }
+.youtube-frame iframe { display: block; border: 0; width: 100%; height: 100%; min-height: 200px; }
+@media (max-width: 900px) { .live-panel { grid-template-columns: minmax(0,1fr) minmax(0,1fr); } .live-actions { grid-column: 1 / -1; } }
+@media (max-width: 600px) { .live-panel { grid-template-columns: minmax(0,1fr); gap: 1rem; } .live-actions { grid-column: auto; } .sermon { padding: 1rem; } }

@@ -129,9 +129,9 @@
       "giving": "https://www.shine-church.org/dedication"
     },
     "sermon": {
-      "title": "把信仰帶進每一天",
-      "text": "在火樂教會 YouTube 頻道，聆聽主日信息與敬拜，一起走在信仰的路上。",
-      "url": "https://www.youtube.com/channel/UC-aXkHgB_wHR2Y0TJF6o23A",
+      "title": "每週主日信息",
+      "text": "火樂教會每週主日信息，隨官方播放清單更新。點選播放器清單圖示可選擇其他週次。",
+      "url": "https://www.youtube.com/playlist?list=PLWWNIkzzdvLjZvCVqrc66NyQc8vBoPyJp",
       "image": "/shine-church/original-spark.jpg"
     },
     "giving": {

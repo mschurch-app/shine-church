@@ -6,8 +6,9 @@
   <title>火樂教會 SHiNE Church｜喜樂的光明之子</title>
   <meta name="description" content="火樂教會 SHiNE Church，喜樂的光明之子。台中南屯主日崇拜、兒童主日學、教會生活與聚會交通資訊。">
   <link rel="icon" href="/shine-church/logo.png">
-  <link rel="stylesheet" href="./styles.css?v=news-layout-2">
-  <script src="./site.js?v=4701ece" defer></script>
+  <link rel="stylesheet" href="./styles.css?v=weekly-1">
+  <script src="./site.js?v=weekly-1" defer></script>
+  <script type="module" src="./media.js?v=weekly-1"></script>
 </head>
 <body>
   <a class="skip" href="#main">跳至主內容</a>
@@ -49,6 +50,14 @@
         <figure class="hero-figure">
           <img id="hero-image" src="/shine-church/original-spark.jpg" alt="教會首頁照片" width="800" height="900">
         </figure>
+      </div>
+    </section>
+
+    <section id="live" class="live-section" aria-labelledby="live-title">
+      <div class="wrap live-panel">
+        <div><p class="eyebrow">SUNDAY SERVICE · 每週日 10:30</p><h2 id="live-title">一起迎接主日</h2><p id="live-date">台灣時間（UTC+8）</p></div>
+        <div class="live-clock" aria-label="距離下次主日聚會"><p id="live-state">主日聚會倒數</p><div id="live-countdown" class="countdown-digits">每週日 10:30</div></div>
+        <div class="live-actions"><a class="btn btn-dark" href="https://www.youtube.com/channel/UC-aXkHgB_wHR2Y0TJF6o23A/live" target="_blank" rel="noopener noreferrer">前往主日直播</a><a href="https://www.youtube.com/@SHiNE.Church/streams" target="_blank" rel="noopener noreferrer">最新直播與回看 ↗</a><p class="live-note">實際開播及異動以教會 YouTube 公告為準。</p></div>
       </div>
     </section>
 
@@ -106,7 +115,7 @@
         <h2 id="pastors-title" class="section-title">牧者與講道</h2>
         <div id="pastor-list" class="cards pastors"></div>
       <article id="sermon" class="sermon" hidden>
-          <img id="sermon-image" class="sermon-image" alt="" hidden>
+          <div class="youtube-frame"><iframe id="sermon-player" title="火樂教會每週主日信息播放清單" src="https://www.youtube.com/embed/videoseries?list=PLWWNIkzzdvLjZvCVqrc66NyQc8vBoPyJp&amp;rel=0&amp;hl=zh-TW" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
           <div class="sermon-body">
             <p class="eyebrow">講道影音</p>
             <h3 id="sermon-title" class="sermon-title"></h3>
